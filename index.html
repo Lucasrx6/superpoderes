@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranking Épico de Superpoderes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cosmic-bg" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <main class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Ranking Épico de Superpoderes</p>
+      <h1>O Grande Duelo de Superpoderes</h1>
+      <p class="subtitle">Clique nas cartas para revelar o ranking oficial!</p>
+    </header>
+
+    <section class="power-grid" aria-label="Cartas de superpoderes">
+      <button class="power-card" type="button" data-power="luck">
+        <span class="card-glow"></span>
+        <img src="assets/sorte-infinita.svg" alt="Ilustração de Sorte Infinita">
+        <span class="card-body">
+          <span class="power-name">Sorte Infinita</span>
+          <span class="reveal-hint">Revelar posição</span>
+        </span>
+      </button>
+
+      <button class="power-card" type="button" data-power="time">
+        <span class="card-glow"></span>
+        <img src="assets/viagem-no-tempo.svg" alt="Ilustração de Viagem no Tempo">
+        <span class="card-body">
+          <span class="power-name">Viagem no Tempo</span>
+          <span class="reveal-hint">Revelar posição</span>
+        </span>
+      </button>
+
+      <button class="power-card" type="button" data-power="shapeshifter">
+        <span class="card-glow"></span>
+        <img src="assets/metamorfo-infinito.svg" alt="Ilustração de Metamorfo Infinito">
+        <span class="card-body">
+          <span class="power-name">Metamorfo Infinito</span>
+          <span class="reveal-hint">Revelar posição</span>
+        </span>
+      </button>
+
+      <button class="power-card" type="button" data-power="mind">
+        <span class="card-glow"></span>
+        <img src="assets/controlar-mentes.svg" alt="Ilustração de Ler e Controlar Mentes">
+        <span class="card-body">
+          <span class="power-name">Ler e Controlar Mentes</span>
+          <span class="reveal-hint">Revelar posição</span>
+        </span>
+      </button>
+
+      <button class="power-card" type="button" data-power="indestructible">
+        <span class="card-glow"></span>
+        <img src="assets/indestrutibilidade.svg" alt="Ilustração de Indestrutibilidade Controlada">
+        <span class="card-body">
+          <span class="power-name">Indestrutibilidade Controlada</span>
+          <span class="reveal-hint">Revelar posição</span>
+        </span>
+      </button>
+
+      <button class="power-card" type="button" data-power="invisibility">
+        <span class="card-glow"></span>
+        <img src="assets/invisibilidade.svg" alt="Ilustração de Invisibilidade">
+        <span class="card-body">
+          <span class="power-name">Invisibilidade</span>
+          <span class="reveal-hint">Revelar posição</span>
+        </span>
+      </button>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <article class="power-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="icon-close" type="button" aria-label="Fechar modal">×</button>
+      <img class="modal-image" src="assets/sorte-infinita.svg" alt="">
+      <div class="modal-content">
+        <p class="ranking-badge" id="modalRanking"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalText"></p>
+        <button class="close-button" type="button">Fechar</button>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

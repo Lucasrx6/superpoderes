@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ler e Controlar Mentes">
+  <defs>
+    <radialGradient id="g" cx="52%" cy="42%" r="75%">
+      <stop offset="0" stop-color="#f0abfc"/>
+      <stop offset=".45" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#060510"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <path d="M146 238c-38-5-66-36-66-75 0-43 34-77 77-77 18 0 35 6 48 17 13-11 30-17 48-17 43 0 77 34 77 77 0 39-29 71-67 75-12 34-40 57-58 57s-46-23-59-57z" fill="#fff" opacity=".88"/>
+  <path d="M126 158c36-27 70 25 36 49m75-49c-36-27-70 25-36 49m-38 33c24 23 58 23 82 0" fill="none" stroke="#32145f" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="88" cy="122" r="9" fill="#ffd166"/>
+  <circle cx="313" cy="102" r="7" fill="#38bdf8"/>
+  <circle cx="322" cy="250" r="10" fill="#ff35d3"/>
+  <text x="200" y="348" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="25" font-weight="800">Controlar Mentes</text>
+</svg>

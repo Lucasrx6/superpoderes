@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Indestrutibilidade Controlada">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120725"/>
+      <stop offset=".48" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <path d="M200 70l112 45v76c0 75-45 119-112 145C133 310 88 266 88 191v-76z" fill="#fff" opacity=".88"/>
+  <path d="M200 101l76 31v59c0 51-28 82-76 105-48-23-76-54-76-105v-59z" fill="#111827"/>
+  <path d="M163 198l26 28 56-71" fill="none" stroke="#ffd166" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="348" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="800">Indestrutibilidade</text>
+</svg>
