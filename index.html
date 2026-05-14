@@ -21,61 +21,108 @@
     <header class="hero">
       <p class="eyebrow">Ranking Épico de Superpoderes</p>
       <h1>O Grande Duelo de Superpoderes</h1>
-      <p class="subtitle">Clique nas cartas para revelar o ranking oficial!</p>
+      <p class="subtitle">As posições serão reveladas automaticamente. Depois, clique nas cartas para abrir o veredito completo.</p>
     </header>
+
+    <section class="reveal-stage" aria-label="Sistema automático de revelação">
+      <div class="verdict-console">
+        <p class="console-kicker">Sistema de veredito ativado</p>
+        <h2 id="revealTitle">Preparando os desafios...</h2>
+        <p id="revealText">Utilidade, combate, saúde mental e impacto mundial entram na arena antes do ranking final.</p>
+        <div class="progress-shell" aria-hidden="true">
+          <span id="revealProgress"></span>
+        </div>
+        <button class="replay-button" type="button" id="replayReveal">Reiniciar revelação</button>
+      </div>
+
+      <div class="challenge-grid" aria-label="Critérios de avaliação">
+        <article class="challenge-card">
+          <span>01</span>
+          <h3>Dia a Dia</h3>
+          <p>Pagar boletos, evitar trânsito, resolver tarefas e transformar rotina em vantagem real.</p>
+        </article>
+        <article class="challenge-card">
+          <span>02</span>
+          <h3>Combate</h3>
+          <p>Sobrevivência, defesa, ataque e domínio quando o mundo entra em colapso.</p>
+        </article>
+        <article class="challenge-card">
+          <span>03</span>
+          <h3>Sanidade</h3>
+          <p>Qualidade de vida, felicidade, controle emocional e risco de enlouquecer com o próprio poder.</p>
+        </article>
+        <article class="challenge-card">
+          <span>04</span>
+          <h3>Impacto Global</h3>
+          <p>A ameaça máxima para o planeta, a história, governos e a linha do tempo.</p>
+        </article>
+      </div>
+    </section>
 
     <section class="power-grid" aria-label="Cartas de superpoderes">
       <button class="power-card" type="button" data-power="luck">
+        <span class="rank-seal">?</span>
         <span class="card-glow"></span>
         <img src="assets/sorte-infinita.svg" alt="Ilustração de Sorte Infinita">
         <span class="card-body">
           <span class="power-name">Sorte Infinita</span>
-          <span class="reveal-hint">Revelar posição</span>
+          <span class="card-verdict">Aguardando veredito...</span>
+          <span class="reveal-hint">Abrir análise</span>
         </span>
       </button>
 
       <button class="power-card" type="button" data-power="time">
+        <span class="rank-seal">?</span>
         <span class="card-glow"></span>
         <img src="assets/viagem-no-tempo.svg" alt="Ilustração de Viagem no Tempo">
         <span class="card-body">
           <span class="power-name">Viagem no Tempo</span>
-          <span class="reveal-hint">Revelar posição</span>
+          <span class="card-verdict">Aguardando veredito...</span>
+          <span class="reveal-hint">Abrir análise</span>
         </span>
       </button>
 
       <button class="power-card" type="button" data-power="shapeshifter">
+        <span class="rank-seal">?</span>
         <span class="card-glow"></span>
         <img src="assets/metamorfo-infinito.svg" alt="Ilustração de Metamorfo Infinito">
         <span class="card-body">
           <span class="power-name">Metamorfo Infinito</span>
-          <span class="reveal-hint">Revelar posição</span>
+          <span class="card-verdict">Aguardando veredito...</span>
+          <span class="reveal-hint">Abrir análise</span>
         </span>
       </button>
 
       <button class="power-card" type="button" data-power="mind">
+        <span class="rank-seal">?</span>
         <span class="card-glow"></span>
         <img src="assets/controlar-mentes.svg" alt="Ilustração de Ler e Controlar Mentes">
         <span class="card-body">
           <span class="power-name">Ler e Controlar Mentes</span>
-          <span class="reveal-hint">Revelar posição</span>
+          <span class="card-verdict">Aguardando veredito...</span>
+          <span class="reveal-hint">Abrir análise</span>
         </span>
       </button>
 
       <button class="power-card" type="button" data-power="indestructible">
+        <span class="rank-seal">?</span>
         <span class="card-glow"></span>
         <img src="assets/indestrutibilidade.svg" alt="Ilustração de Indestrutibilidade Controlada">
         <span class="card-body">
           <span class="power-name">Indestrutibilidade Controlada</span>
-          <span class="reveal-hint">Revelar posição</span>
+          <span class="card-verdict">Aguardando veredito...</span>
+          <span class="reveal-hint">Abrir análise</span>
         </span>
       </button>
 
       <button class="power-card" type="button" data-power="invisibility">
+        <span class="rank-seal">?</span>
         <span class="card-glow"></span>
         <img src="assets/invisibilidade.svg" alt="Ilustração de Invisibilidade">
         <span class="card-body">
           <span class="power-name">Invisibilidade</span>
-          <span class="reveal-hint">Revelar posição</span>
+          <span class="card-verdict">Aguardando veredito...</span>
+          <span class="reveal-hint">Abrir análise</span>
         </span>
       </button>
     </section>
@@ -89,6 +136,7 @@
         <p class="ranking-badge" id="modalRanking"></p>
         <h2 id="modalTitle"></h2>
         <p id="modalText"></p>
+        <div class="modal-breakdown" id="modalBreakdown"></div>
         <button class="close-button" type="button">Fechar</button>
       </div>
     </article>
